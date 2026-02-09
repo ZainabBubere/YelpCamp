@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (Secrets)
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Database (if running a local instance in a folder)
+data/
